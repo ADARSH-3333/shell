@@ -1,0 +1,6 @@
+#compiled executables 
+myshell
+*.o
+
+#dumps
+*.core
